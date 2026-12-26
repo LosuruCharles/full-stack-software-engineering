@@ -5,6 +5,7 @@ import { CreateCommunityDto } from './dto/create-community.dto';
 
 @Injectable()
 export class CommunitiesService {
+  // In-memory storage: wiped on every server restart
   private readonly communities: Community[] = [];
 
   async findAll(search?: string): Promise<Community[]> {
